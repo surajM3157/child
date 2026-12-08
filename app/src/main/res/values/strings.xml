@@ -1,0 +1,113 @@
+<resources>
+    <string name="app_name">FamilyGuardChild</string>
+    <string name="family_control">FamilyControl</string>
+    <string name="family_control_for_kids">FAMILY CONTROL FOR KIDS</string>
+    <string name="onboarding_title_1">Big adventures.</string>
+    <string name="onboarding_title_2">A safer little world.</string>
+    <string name="onboarding_subtitle">Stay connected to your family, build healthy habits, and explore with a little more confidence.</string>
+    <string name="feature_safety">Safety, with your understanding</string>
+    <string name="feature_connected_apps">One family. Two connected apps.</string>
+    <string name="feature_always_shared">You always know what is shared</string>
+    <string name="set_up_device_parent">Set up this device together with your parent.</string>
+    <string name="btn_lets_get_started">Let’s get started</string>
+    <string name="set_up_with_parent">Set up with your parent</string>
+
+    <string name="set_up_this_device">Set up this device</string>
+    <string name="child_device_setup">CHILD DEVICE SETUP</string>
+    <string name="setup_step_indicator">01 / 03</string>
+    <string name="permissions_title_1">A few permissions.</string>
+    <string name="permissions_title_2">More peace of mind.</string>
+    <string name="permissions_description">Choose what to share, together. We’ll explain each permission before Android asks for access.</string>
+
+    <string name="usage_limits">Usage Limits</string>
+    <string name="usage_limits_desc">Limit screen and app usage time for this device.</string>
+    <string name="accessibility_permission">Accessibility Permission</string>
+    <string name="accessibility_permission_desc">This service can observe app activity and interact with the screen. Review the Android disclosure.</string>
+    <string name="display_over_other_apps">Display Over Other Apps</string>
+    <string name="display_over_other_apps_desc">Allow family rules to appear over other apps.</string>
+
+    <string name="remote_camera">Remote Camera</string>
+    <string name="remote_camera_desc">View the surroundings remotely via the camera of this device.</string>
+    <string name="camera_permission">Camera Permission</string>
+    <string name="camera_permission_desc">Your camera stays off until a check-in. Android shows a camera indicator when it is in use.</string>
+
+    <string name="one_way_audio">One-Way Audio</string>
+    <string name="one_way_audio_desc">Listen to the surrounding sounds remotely via the microphone of this device.</string>
+    <string name="microphone_permission">Microphone Permission</string>
+    <string name="microphone_permission_desc">Android shows a microphone indicator whenever audio is being shared.</string>
+
+    <string name="sync_notifications">Sync Notifications</string>
+    <string name="sync_notifications_desc">Sync and view app notifications for this device.</string>
+    <string name="notifications_access">Notifications Access</string>
+    <string name="notifications_access_desc">Notification content may include private messages. Review this together before enabling.</string>
+
+    <string name="live_location">Live Location</string>
+    <string name="live_location_desc">View this device’s live location and route history.</string>
+    <string name="location_permission">Location Permission</string>
+    <string name="location_permission_desc">Allow precise location for family location sharing.</string>
+    <string name="background_location">Background Location</string>
+    <string name="background_location_desc">Review “Allow all the time” in Android settings for background updates.</string>
+    <string name="physical_activity_permission">Physical Activity Permission</string>
+    <string name="physical_activity_permission_desc">Allow physical activity access for journey updates.</string>
+
+    <string name="usage_report">Usage Report</string>
+    <string name="usage_report_desc">View screen usage time and app usage for this device.</string>
+    <string name="user_usage_permission">User Usage Permission</string>
+    <string name="user_usage_permission_desc">Share time spent in apps. This permission does not share your screen.</string>
+
+    <string name="call_safety">Call Safety</string>
+    <string name="call_safety_desc">Help manage unwanted calls and review call activity.</string>
+    <string name="call_log_permission">Call Log Permission</string>
+    <string name="call_log_permission_desc">Share recent call activity. This does not record phone conversations.</string>
+    <string name="phone_permission">Phone Permission</string>
+    <string name="phone_permission_desc">Support family call rules on this device.</string>
+    <string name="contacts_permission">Contacts Permission</string>
+    <string name="contacts_permission_desc">Identify trusted contacts.</string>
+
+    <string name="sms_safety">SMS Safety</string>
+    <string name="sms_safety_desc">Help identify suspicious or unwanted text messages.</string>
+    <string name="sms_permission">SMS Permission</string>
+    <string name="sms_permission_desc">Your parent may see message content. Enable only after reviewing together.</string>
+
+    <string name="albums_safety">Albums Safety</string>
+    <string name="albums_safety_desc">Review access to photos and media with your parent.</string>
+    <string name="photos_media_permission">Photos &amp; Media Permission</string>
+    <string name="photos_media_permission_desc">Choose which photos and media this app can access in Android settings.</string>
+
+    <string name="keep_running_background">Keep running in the background</string>
+    <string name="keep_running_background_desc">Keep FamilyControl running for reliable safety updates.</string>
+    <string name="ignore_battery_optimization">Ignore Battery Optimization</string>
+    <string name="ignore_battery_optimization_desc">Review battery settings to allow background activity.</string>
+    <string name="allow_auto_start">Allow Auto-start</string>
+    <string name="allow_auto_start_desc">Review the device’s auto-start settings, where supported.</string>
+    <string name="device_admin_permission">Device Admin Permission</string>
+    <string name="device_admin_permission_desc">Review the Android device administration disclosure before enabling.</string>
+
+    <string name="btn_confirm_all_permissions">Confirm All Permissions</string>
+
+    <!-- Usage Safety Screen -->
+    <string name="skip">Skip</string>
+    <string name="usage_safety">Usage Safety</string>
+    <string name="usage_safety_desc_1">With the child\'s permission, activate more features to collect more data to protect their safety.</string>
+    <string name="usage_safety_desc_2">After activation, you must enable the same feature in the "FamilyControl for Parent" app.</string>
+    <string name="call_safety_detail_desc">After activation, you can block their calls and check the call logs of this device on the "FamilyControl for parent" app\'s notification page.</string>
+    <string name="sms_safety_detail_desc">After activation, you can filter suspicious messages and review text safety alerts on the parent app.</string>
+
+
+    <string name="albums_safety1">Albums Safety</string>
+
+    <string name="storage_permission">Storage Permission</string>
+    <string name="ussed_safely">After activation, if new images on this device are inappropriate, they will be detected, and you can check them on the FlashGet Kids for parent app\'s notification page</string>
+    <string name="his_device">Set up this device</string>
+    <string name="this_together">Prefer a cleaner home screen? You can hide the launcher icon after reviewing this together.</string>
+    <string name="always_a_way_back">Always a way back</string>
+    <string name="hiding_the_icon">Open Android Settings → Apps → FamilyControl to manage the app. Agree on how to access it before hiding the icon.</string>
+    <string name="keep_icon_amp_continue"><![CDATA[Keep icon & continue]]></string>
+    <string name="keep_it_visible_by_default">Keep it visible by default</string>
+    <string name="your_app_nyour_choice">Your app.\nYour choice.</string>
+    <string name="this_only_removes_the_home_screen_icon_it_does_not_hide_android_s_privacy_indicators_or_active_service_notifications">This only removes the home screen icon. It does not hide Android\'s privacy indicators or active-service notifications.</string>
+    <string name="off_recommended">Off · recommended</string>
+    <string name="hide_launcher_icon">Hide launcher icon</string>
+    <string name="hide_icon_amp_continue"><![CDATA[Hide icon & continue]]></string>
+
+</resources>

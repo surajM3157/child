@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+  <!-- Yellow Star Card behind -->
+  <path
+      android:fillColor="#FFC727"
+      android:pathData="M38,30 L62,22 C65,21 68,23 69,26 L79,52 C80,55 78,58 75,59 L51,67 C48,68 45,66 44,63 L34,37 C33,34 35,31 38,30 Z" />
+
+  <!-- Purple Face Card behind -->
+  <path
+      android:fillColor="#7F56D9"
+      android:pathData="M65,20 L89,28 C92,29 94,32 93,35 L85,61 C84,64 81,66 78,65 L54,57 C51,56 49,53 50,50 L58,24 C59,21 62,19 65,20 Z" />
+
+  <!-- Shield Front -->
+  <path
+      android:fillColor="#12B76A"
+      android:pathData="M60,18 C60,18 78,28 78,42 C78,60 60,74 60,74 C60,74 42,60 42,42 C42,28 60,18 60,18 Z" />
+
+  <!-- White Checkmark on Shield -->
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M54,44 L48,38 L44,42 L54,52 L74,32 L70,28 Z" />
+
+  <!-- Sparkle dots -->
+  <path
+      android:fillColor="#7F56D9"
+      android:pathData="M32,24 L34,20 L38,18 L34,16 L32,12 L30,16 L26,18 L30,20 Z" />
+  <path
+      android:fillColor="#7F56D9"
+      android:pathData="M88,38 L89,35 L92,34 L89,33 L88,30 L87,33 L84,34 L87,35 Z" />
+
+</vector>
