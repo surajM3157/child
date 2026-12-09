@@ -3,6 +3,7 @@ package com.example.familyguardchild.ui.onBoardingModel.activity
 import com.example.familyguardchild.R
 import com.example.familyguardchild.baseBind.BaseBindActivity
 import com.example.familyguardchild.databinding.ActivityDevicePermisionBinding
+import com.example.familyguardchild.utility.helper.LocationPermissionHandler
 import com.example.familyguardchild.utility.helper.MediaPermissionHandler
 import com.example.familyguardchild.utility.helper.PermissionHandler
 import com.example.familyguardchild.utility.permissions.AccessibilityPermission
@@ -20,7 +21,6 @@ class DevicePermissionActivity : BaseBindActivity<ActivityDevicePermisionBinding
     }
 
     private fun setupClickListeners() {
-
         binding.ivBack.setOnClickListener {
             finish()
         }
@@ -41,7 +41,6 @@ class DevicePermissionActivity : BaseBindActivity<ActivityDevicePermisionBinding
     private fun updatePermissionStatus() {
 
         val accessibilityGranted = AccessibilityPermission.isEnabled(this)
-
         val overlayGranted = OverlayPermission.isGranted(this)
 
         binding.switchAccessibility.setImageResource(
@@ -60,21 +59,20 @@ class DevicePermissionActivity : BaseBindActivity<ActivityDevicePermisionBinding
         updatePermissionStatus()
     }
 
+
     override fun onRequestPermissionsResult(
-        requestCode: Int,
-        permissions: Array<out String>,
-        grantResults: IntArray
+        requestCode: Int, permissions: Array<out String>, grantResults: IntArray
     ) {
         super.onRequestPermissionsResult(
-            requestCode,
-            permissions,
-            grantResults
+            requestCode, permissions, grantResults
         )
 
         MediaPermissionHandler.handlePermissionResult(
-            this,
-            requestCode,
-            grantResults
+            this, requestCode, grantResults
+        )
+
+        LocationPermissionHandler.handlePermissionResult(
+            this, requestCode, grantResults
         )
     }
 }

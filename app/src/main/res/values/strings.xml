@@ -109,5 +109,8 @@
     <string name="off_recommended">Off · recommended</string>
     <string name="hide_launcher_icon">Hide launcher icon</string>
     <string name="hide_icon_amp_continue"><![CDATA[Hide icon & continue]]></string>
+    <string name="location_permission_guide">Location permission guide</string>
+    <string name="ok">OK</string>
+    <string name="in_order_to_track_this_device_at_any_time_please_allow_location_permission_first_select_an_option_other_than_deny_then_enable_allow_all_the_time">In order to track this device at any time, please allow location permission. First select an option other than Deny, then enable Allow all the time.</string>
 
 </resources>

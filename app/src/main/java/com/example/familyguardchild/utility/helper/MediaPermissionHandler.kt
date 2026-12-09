@@ -4,6 +4,7 @@ package com.example.familyguardchild.utility.helper
 import android.app.Activity
 import android.content.pm.PackageManager
 import android.widget.Toast
+import com.example.familyguardchild.ui.onBoardingModel.popup.LocationPermissionDialog
 import com.example.familyguardchild.utility.constants.Count.REQUEST_AUDIO
 import com.example.familyguardchild.utility.constants.Count.REQUEST_CAMERA
 import com.example.familyguardchild.utility.extension.showToast
@@ -40,6 +41,7 @@ object MediaPermissionHandler {
                 } else {
                     showToast(activity, "Audio permission not granted")
                 }
+                LocationPermissionDialog.show(activity)
             }
         }
     }
@@ -47,6 +49,8 @@ object MediaPermissionHandler {
     private fun requestAudioIfNeeded(activity: Activity) {
         if (!AudioPermission.isGranted(activity)) {
             AudioPermission.request(activity)
+        } else {
+            LocationPermissionDialog.show(activity)
         }
     }
 }
