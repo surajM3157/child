@@ -11,10 +11,13 @@ import com.example.familyguardchild.utility.constants.Count.REQUEST_CAMERA
 object CameraPermission {
 
     fun isGranted(context: Context): Boolean {
-        val granted = ContextCompat.checkSelfPermission(
-            context, Manifest.permission.CAMERA
-        ) == PackageManager.PERMISSION_GRANTED
-        return granted
+        return try {
+            ContextCompat.checkSelfPermission(
+                context.applicationContext, Manifest.permission.CAMERA
+            ) == PackageManager.PERMISSION_GRANTED
+        } catch (_: Exception) {
+            false
+        }
     }
 
     fun request(activity: Activity) {

@@ -112,5 +112,11 @@
     <string name="location_permission_guide">Location permission guide</string>
     <string name="ok">OK</string>
     <string name="in_order_to_track_this_device_at_any_time_please_allow_location_permission_first_select_an_option_other_than_deny_then_enable_allow_all_the_time">In order to track this device at any time, please allow location permission. First select an option other than Deny, then enable Allow all the time.</string>
+    <string name="your_child_s_device">Several steps need to be completed to enable accessibility permissions. We have sent the tutorial to your FlashGet Kids for parents. You can follow these steps to enable it on your child\'s device.</string>
+    <string name="you_can_find_this_tutorial">Tip: After completing the nickname settings in the FlashGet Kids for parents, click \"Notifications\" at the bottom of the homepage, and then you can find this tutorial.</string>
+    <string name="got_it">Got it</string>
+    <string name="allow">Allow</string>
+    <string name="enable_accessibility_permissions">Enable Accessibility Permissions</string>
+    <string name="not_now">Not now</string>
 
 </resources>

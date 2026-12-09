@@ -9,19 +9,20 @@ import com.example.familyguardchild.service.MyAccessibilityService
 
 object AccessibilityPermission {
     fun isEnabled(context: Context): Boolean {
+        return try {
+            val componentName = ComponentName(
+                context.applicationContext, MyAccessibilityService::class.java
+            )
 
-        val componentName = ComponentName(
-            context,
-            MyAccessibilityService::class.java
-        )
+            val enabledServices = Settings.Secure.getString(
+                context.applicationContext.contentResolver, Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES
+            ) ?: return false
 
-        val enabledServices = Settings.Secure.getString(
-            context.contentResolver,
-            Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES
-        ) ?: return false
-
-        return enabledServices.split(":").any { service ->
-            ComponentName.unflattenFromString(service) == componentName
+            return enabledServices.split(":").any { service ->
+                ComponentName.unflattenFromString(service) == componentName
+            }
+        } catch (_: Exception) {
+            false
         }
     }
 

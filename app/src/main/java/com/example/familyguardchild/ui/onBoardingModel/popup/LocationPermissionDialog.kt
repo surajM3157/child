@@ -4,6 +4,7 @@ import android.app.Activity
 import android.app.AlertDialog
 import android.view.LayoutInflater
 import com.example.familyguardchild.databinding.DialogLocationPermissionBinding
+import com.example.familyguardchild.utility.extension.setDialogWidth
 import com.example.familyguardchild.utility.helper.LocationPermissionHandler
 
 
@@ -30,8 +31,6 @@ object LocationPermissionDialog {
         }
 
         dialog.show()
-        dialog.window?.setBackgroundDrawableResource(
-            android.R.color.transparent
-        )
+        dialog.setDialogWidth(activity)
     }
 }

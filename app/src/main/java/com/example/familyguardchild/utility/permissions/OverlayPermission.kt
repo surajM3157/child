@@ -8,7 +8,11 @@ import android.provider.Settings
 object OverlayPermission {
 
     fun isGranted(context: Context): Boolean {
-        return Settings.canDrawOverlays(context)
+        return try {
+            Settings.canDrawOverlays(context.applicationContext)
+        } catch (_: Exception) {
+            false
+        }
     }
 
     // Open Overlay Settings

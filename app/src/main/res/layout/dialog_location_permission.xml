@@ -26,14 +26,19 @@
         android:scaleType="fitCenter"
         android:src="@drawable/img_location" />
 
-    <Button
+
+    <TextView
         android:id="@+id/btnLocationOk"
         android:layout_width="match_parent"
         android:layout_height="58dp"
-        android:background="@drawable/bg_card_family"
+        android:layout_marginTop="30dp"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:background="@drawable/bg_button_text"
         android:text="@string/ok"
         android:textAllCaps="false"
-        android:textColor="@android:color/white"
-        android:textSize="20sp" />
+        android:textColor="@color/bg_button_text"
+        android:textSize="16sp" />
+
 
 </LinearLayout>

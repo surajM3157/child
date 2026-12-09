@@ -1,8 +1,10 @@
 package com.example.familyguardchild.ui.onBoardingModel.activity
 
+import android.view.View
 import com.example.familyguardchild.R
 import com.example.familyguardchild.baseBind.BaseBindActivity
 import com.example.familyguardchild.databinding.ActivityDevicePermisionBinding
+import com.example.familyguardchild.ui.onBoardingModel.popup.AccessibilityPermissionDialog
 import com.example.familyguardchild.utility.helper.LocationPermissionHandler
 import com.example.familyguardchild.utility.helper.MediaPermissionHandler
 import com.example.familyguardchild.utility.helper.PermissionHandler
@@ -25,9 +27,20 @@ class DevicePermissionActivity : BaseBindActivity<ActivityDevicePermisionBinding
             finish()
         }
 
+
         binding.switchAccessibility.setOnClickListener {
-            PermissionHandler.handleAccessibilityPermission(this)
+
+            if (!AccessibilityPermission.isEnabled(this)) {
+                AccessibilityPermissionDialog.show(this, onAllow = {
+                    PermissionHandler.handleAccessibilityPermission(this)
+                }, onNotNow = {
+                    binding.llAccessibility.visibility = View.GONE
+                })
+            } else {
+                updatePermissionStatus()
+            }
         }
+
 
         binding.switchDisplayOver.setOnClickListener {
             PermissionHandler.handleOverlayPermission(this)
