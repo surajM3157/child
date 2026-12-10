@@ -140,6 +140,7 @@
 
             <!-- Card 1: Usage Limits -->
             <LinearLayout
+                android:id="@+id/llUsageLimit"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
@@ -196,11 +197,12 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
+                    android:layout_marginVertical="10dp"
                     android:background="@color/secondary_text" />
 
                 <!-- Row 1: Accessibility Permission -->
                 <LinearLayout
+                    android:id="@+id/llAccessibility"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:baselineAligned="false"
@@ -239,14 +241,10 @@
                         android:src="@drawable/ic_toggle" />
                 </LinearLayout>
 
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
-                    android:background="@color/secondary_text" />
 
                 <!-- Row 2: Display Over Other Apps -->
                 <LinearLayout
+                    android:id="@+id/llDisplayOtherApp"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:baselineAligned="false"
@@ -256,6 +254,7 @@
                     <LinearLayout
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
                         android:layout_weight="1"
                         android:orientation="vertical"
                         android:paddingEnd="12dp">
@@ -346,7 +345,7 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
+                    android:layout_marginVertical="10dp"
                     android:background="@color/secondary_text" />
 
                 <!-- Row: Camera Permission -->
@@ -450,7 +449,7 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
+                    android:layout_marginVertical="10dp"
                     android:background="@color/secondary_text" />
 
                 <!-- Row: Microphone Permission -->
@@ -554,7 +553,7 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
+                    android:layout_marginVertical="10dp"
                     android:background="@color/secondary_text" />
 
                 <!-- Row: Notifications Access -->
@@ -657,7 +656,7 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
+                    android:layout_marginVertical="10dp"
                     android:background="@color/secondary_text" />
 
                 <!-- Row 1: Location Permission -->
@@ -700,16 +699,12 @@
                         android:src="@drawable/ic_toggle" />
                 </LinearLayout>
 
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
-                    android:background="@color/secondary_text" />
 
                 <!-- Row 2: Background Location -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
                     android:baselineAligned="false"
                     android:gravity="center_vertical"
                     android:orientation="horizontal">
@@ -746,16 +741,12 @@
                         android:src="@drawable/ic_toggle" />
                 </LinearLayout>
 
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
-                    android:background="@color/secondary_text" />
 
                 <!-- Row 3: Physical Activity Permission -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
                     android:baselineAligned="false"
                     android:gravity="center_vertical"
                     android:orientation="horizontal">
@@ -853,7 +844,7 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
+                    android:layout_marginVertical="10dp"
                     android:background="@color/secondary_text" />
 
                 <!-- Row: User Usage Permission -->
@@ -957,7 +948,7 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
+                    android:layout_marginVertical="10dp"
                     android:background="@color/secondary_text" />
 
                 <!-- Row 1: Call Log Permission -->
@@ -999,17 +990,11 @@
                         android:layout_height="40dp"
                         android:src="@drawable/ic_toggle" />
                 </LinearLayout>
-
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
-                    android:background="@color/secondary_text" />
-
                 <!-- Row 2: Phone Permission -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
                     android:baselineAligned="false"
                     android:gravity="center_vertical"
                     android:orientation="horizontal">
@@ -1045,17 +1030,11 @@
                         android:layout_height="40dp"
                         android:src="@drawable/ic_toggle" />
                 </LinearLayout>
-
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
-                    android:background="@color/secondary_text" />
-
                 <!-- Row 3: Contacts Permission -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
                     android:baselineAligned="false"
                     android:gravity="center_vertical"
                     android:orientation="horizontal">
@@ -1153,7 +1132,7 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
+                    android:layout_marginVertical="10dp"
                     android:background="@color/secondary_text" />
 
                 <!-- Row: SMS Permission -->
@@ -1257,7 +1236,7 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
+                    android:layout_marginVertical="10dp"
                     android:background="@color/secondary_text" />
 
                 <!-- Row: Photos & Media Permission -->
@@ -1361,7 +1340,7 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
+                    android:layout_marginVertical="10dp"
                     android:background="@color/secondary_text" />
 
                 <!-- Row 1: Ignore Battery Optimization -->
@@ -1407,13 +1386,14 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
+                    android:layout_marginVertical="10dp"
                     android:background="@color/secondary_text" />
 
                 <!-- Row 2: Allow Auto-start -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
                     android:baselineAligned="false"
                     android:gravity="center_vertical"
                     android:orientation="horizontal">
@@ -1450,16 +1430,12 @@
                         android:src="@drawable/ic_toggle" />
                 </LinearLayout>
 
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="1dp"
-                    android:layout_marginVertical="16dp"
-                    android:background="@color/secondary_text" />
 
                 <!-- Row 3: Device Admin Permission -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
                     android:baselineAligned="false"
                     android:gravity="center_vertical"
                     android:orientation="horizontal">
@@ -1501,23 +1477,23 @@
         </LinearLayout>
     </ScrollView>
 
-<!--    &lt;!&ndash; Bottom Action Button &ndash;&gt;-->
-<!--    <androidx.appcompat.widget.AppCompatButton-->
-<!--        android:id="@+id/btnConfirmPermissions"-->
-<!--        android:layout_width="0dp"-->
-<!--        android:layout_height="56dp"-->
-<!--        android:layout_marginStart="24dp"-->
-<!--        android:layout_marginEnd="24dp"-->
-<!--        android:layout_marginBottom="24dp"-->
-<!--        android:background="@drawable/bg_button"-->
-<!--        android:fontFamily="@font/bold"-->
-<!--        android:text="@string/btn_confirm_all_permissions"-->
-<!--        android:textAllCaps="false"-->
-<!--        android:textSize="16sp"-->
-<!--        android:textColor="@color/icon_color"-->
-<!--        app:layout_constraintBottom_toBottomOf="parent"-->
-<!--        app:layout_constraintEnd_toEndOf="parent"-->
-<!--        app:layout_constraintStart_toStartOf="parent" />-->
+    <!--    &lt;!&ndash; Bottom Action Button &ndash;&gt;-->
+    <!--    <androidx.appcompat.widget.AppCompatButton-->
+    <!--        android:id="@+id/btnConfirmPermissions"-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="56dp"-->
+    <!--        android:layout_marginStart="24dp"-->
+    <!--        android:layout_marginEnd="24dp"-->
+    <!--        android:layout_marginBottom="24dp"-->
+    <!--        android:background="@drawable/bg_button"-->
+    <!--        android:fontFamily="@font/bold"-->
+    <!--        android:text="@string/btn_confirm_all_permissions"-->
+    <!--        android:textAllCaps="false"-->
+    <!--        android:textSize="16sp"-->
+    <!--        android:textColor="@color/icon_color"-->
+    <!--        app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--        app:layout_constraintEnd_toEndOf="parent"-->
+    <!--        app:layout_constraintStart_toStartOf="parent" />-->
 
     <TextView
         android:id="@+id/btnConfirmPermissions"
@@ -1527,14 +1503,14 @@
         android:layout_marginEnd="24dp"
         android:layout_marginBottom="24dp"
         android:background="@drawable/bg_button"
-        android:gravity="center"
-        android:fontFamily="@font/bold"
-        android:text="@string/keep_icon_amp_continue"
-        android:textAllCaps="false"
-        android:textSize="16sp"
-        android:textColor="@color/bg_button_text"
         android:clickable="true"
         android:focusable="true"
+        android:fontFamily="@font/bold"
+        android:gravity="center"
+        android:text="@string/keep_icon_amp_continue"
+        android:textAllCaps="false"
+        android:textColor="@color/bg_button_text"
+        android:textSize="16sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />

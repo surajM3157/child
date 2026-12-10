@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:padding="8dp"
+        android:text="@string/in_order_to_track_this_device_at_any_time_please_allow_location_permission_first_select_an_option_other_than_deny_then_enable_allow_all_the_time"
+        android:textColor="#171717"
+        android:textSize="20sp" />
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="190dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"
+        android:contentDescription="@string/location_permission_guide"
+        android:scaleType="fitCenter"
+        android:src="@drawable/img_location" />
+
+
+    <TextView
+        android:id="@+id/btnLocationOk"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:layout_marginTop="30dp"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:background="@drawable/bg_button_text"
+        android:text="@string/ok"
+        android:textAllCaps="false"
+        android:textColor="@color/bg_button_text"
+        android:textSize="16sp" />
+
+
+</LinearLayout>

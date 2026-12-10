@@ -12,11 +12,14 @@ import com.example.familyguardchild.utility.constants.Count.REQUEST_AUDIO
 object AudioPermission {
 
     fun isGranted(context: Context): Boolean {
-        val granted = ContextCompat.checkSelfPermission(
-            context,
-            Manifest.permission.RECORD_AUDIO
-        ) == PackageManager.PERMISSION_GRANTED
-        return granted
+        return try {
+            ContextCompat.checkSelfPermission(
+                context.applicationContext,
+                Manifest.permission.RECORD_AUDIO
+            ) == PackageManager.PERMISSION_GRANTED
+        } catch (_: Exception) {
+            false
+        }
     }
 
     fun request(activity: Activity) {

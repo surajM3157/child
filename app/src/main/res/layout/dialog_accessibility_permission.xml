@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/bold"
+        android:gravity="start"
+        android:text="@string/enable_accessibility_permissions"
+        android:textColor="@color/text_color"
+        android:textSize="22sp" />
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/tvDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/regular"
+        android:text="@string/your_child_s_device"
+        android:textColor="@color/text_color"
+        android:textSize="16sp" />
+
+    <!-- Information Tip -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:gravity="top"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_check_small" />
+
+        <TextView
+            android:id="@+id/tvTip"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:fontFamily="@font/regular"
+            android:text="@string/you_can_find_this_tutorial"
+            android:textColor="@color/secondary_text"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <!-- Got it Button -->
+    <TextView
+        android:id="@+id/btnAllow"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:layout_marginTop="30dp"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:background="@drawable/bg_button_text"
+        android:text="@string/allow"
+        android:textAllCaps="false"
+        android:textColor="@color/bg_button_text"
+        android:textSize="16sp" />
+
+    <!--<TextView
+        android:id="@+id/tvNotNow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/medium"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:text="@string/not_now"
+        android:textColor="@color/text_color"
+        android:textSize="14sp" />-->
+
+</LinearLayout>
