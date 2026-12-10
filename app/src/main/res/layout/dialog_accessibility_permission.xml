@@ -68,7 +68,7 @@
         android:textColor="@color/bg_button_text"
         android:textSize="16sp" />
 
-    <TextView
+    <!--<TextView
         android:id="@+id/tvNotNow"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -77,6 +77,6 @@
         android:gravity="center"
         android:text="@string/not_now"
         android:textColor="@color/text_color"
-        android:textSize="14sp" />
+        android:textSize="14sp" />-->
 
 </LinearLayout>

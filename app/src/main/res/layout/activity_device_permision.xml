@@ -140,6 +140,7 @@
 
             <!-- Card 1: Usage Limits -->
             <LinearLayout
+                android:id="@+id/llUsageLimit"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
@@ -243,6 +244,7 @@
 
                 <!-- Row 2: Display Over Other Apps -->
                 <LinearLayout
+                    android:id="@+id/llDisplayOtherApp"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:baselineAligned="false"

@@ -118,5 +118,9 @@
     <string name="allow">Allow</string>
     <string name="enable_accessibility_permissions">Enable Accessibility Permissions</string>
     <string name="not_now">Not now</string>
+    <string name="familyguardchild">FamilyGuardChild</string>
+    <string name="turn_it_on">Turn it on.</string>
+    <string name="step_2">Step 2</string>
+    <string name="next">Next</string>
 
 </resources>

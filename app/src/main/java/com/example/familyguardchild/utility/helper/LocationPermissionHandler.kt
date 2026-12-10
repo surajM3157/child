@@ -8,7 +8,7 @@ import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
 import android.provider.Settings
-import androidx.core.app.ActivityCompat
+import androidx.activity.result.ActivityResultLauncher
 import androidx.core.app.ActivityCompat.requestPermissions
 import androidx.core.content.ContextCompat
 import com.example.familyguardchild.utility.constants.Count.REQUEST_LOCATION
@@ -16,7 +16,10 @@ import com.example.familyguardchild.utility.permissions.PhysicalActivityPermissi
 
 object LocationPermissionHandler {
 
-    fun requestLocation(activity: Activity) {
+    private var settingsLauncher: ActivityResultLauncher<Intent>? = null
+
+    fun requestLocation(activity: Activity, launcher: ActivityResultLauncher<Intent>) {
+        this.settingsLauncher = launcher
 
         val fineGranted = ContextCompat.checkSelfPermission(
             activity, Manifest.permission.ACCESS_FINE_LOCATION
@@ -66,18 +69,27 @@ object LocationPermissionHandler {
     }
 
     private fun showPhysicalActivityPermission(activity: Activity) {
-        PhysicalActivityPermission.request(activity)
+         PhysicalActivityPermission.request(activity)
     }
 
     private fun openAppSettings(activity: Activity) {
         try {
             val intent = Intent(
                 Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
-                Uri.parse("package:${activity.packageName}")
+                Uri.fromParts("package", activity.packageName, null)
             )
-            activity.startActivity(intent)
-
-        } catch (exception: Exception) {
+            if (settingsLauncher != null) {
+                settingsLauncher?.launch(intent)
+            } else {
+                activity.startActivity(intent)
+            }
+        } catch (e: Exception) {
+            try {
+                val fallbackIntent = Intent(Settings.ACTION_SETTINGS)
+                settingsLauncher?.launch(fallbackIntent) ?: activity.startActivity(fallbackIntent)
+            } catch (ex: Exception) {
+                ex.printStackTrace()
+            }
         }
     }
 
@@ -94,6 +106,17 @@ object LocationPermissionHandler {
             fineGranted || coarseGranted
         } catch (_: Exception) {
             false
+        }
+    }
+
+    // बैकग्राउंड लोकेशन ("Allow all the time") चेक करने के लिए
+    fun isBackgroundGranted(context: Context): Boolean {
+        return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            ContextCompat.checkSelfPermission(
+                context.applicationContext, Manifest.permission.ACCESS_BACKGROUND_LOCATION
+            ) == PackageManager.PERMISSION_GRANTED
+        } else {
+            isGranted(context)
         }
     }
 }
